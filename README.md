@@ -42,7 +42,7 @@ alerts ─┐
 ## Quick start (development)
 
 ```bash
-git clone https://github.com/KanaparthySaiSreekar/BAS.git showting && cd showting
+git clone https://github.com/KanaparthySaiSreekar/showting.git && cd showting
 python -m venv .venv && source .venv/bin/activate
 pip install -e ".[dev]"
 
